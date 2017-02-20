@@ -12,7 +12,7 @@
 
 ### SubjectPage
 |名|カラム名|型|制約|例|
-|--|--|--|--|--|
+|:--:|:--:|:--:|:--:|:--:|
 |カテゴリ|category|int|null:false [0-9]|0|
 |タイトル|title|string|null:false|hogehoge|
 |著者ID|user_id|int|null:false|100|
