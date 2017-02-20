@@ -1,4 +1,4 @@
-* # Table List
+# Table List
 
 ### User
 |名|カラム名|型|制約|例|
@@ -18,5 +18,3 @@
 |著者ID|user_id|int|null:false|100|
 |作成日|created-at|||2017-02-21|
 |更新日|updated-at|||2017-02-22|
-
-
